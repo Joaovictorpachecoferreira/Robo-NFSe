@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompNfse xmlns="http://www.abrasf.org.br/nfse.xsd">
+  <Nfse versao="2.04">
+    <InfNfse Id="nfse1001">
+      <Numero>1001</Numero>
+      <CodigoVerificacao>000003E9</CodigoVerificacao>
+      <DataEmissao>2026-11-04T15:00:00</DataEmissao>
+      <Servico>
+        <Valores>
+          <ValorServicos>8639.85</ValorServicos>
+          <ValorDeducoes>0.00</ValorDeducoes>
+          <ValorPis>56.16</ValorPis>
+          <ValorCofins>259.20</ValorCofins>
+          <ValorInss>0.00</ValorInss>
+          <ValorIr>0.00</ValorIr>
+          <ValorCsll>0.00</ValorCsll>
+          <IssRetido>1</IssRetido>
+          <ValorIss>431.99</ValorIss>
+          <Aliquota>5.00</Aliquota>
+        </Valores>
+        <ItemListaServico>7.02</ItemListaServico>
+        <Discriminacao>Execução de obra de engenharia</Discriminacao>
+        <CodigoMunicipio>3550308</CodigoMunicipio>
+      </Servico>
+      <PrestadorServico>
+        <IdentificacaoPrestador>
+          <CpfCnpj><Cnpj>42868828000106</Cnpj></CpfCnpj>
+          <InscricaoMunicipal>42868828</InscricaoMunicipal>
+        </IdentificacaoPrestador>
+        <RazaoSocial>Palheta Assessoria Contábil Ltda</RazaoSocial>
+      </PrestadorServico>
+      <TomadorServico>
+        <IdentificacaoTomador>
+          <CpfCnpj><Cnpj>39958838000128</Cnpj></CpfCnpj>
+        </IdentificacaoTomador>
+        <RazaoSocial>Comercial Horizonte Exemplo S.A.</RazaoSocial>
+      </TomadorServico>
+    </InfNfse>
+  </Nfse>
+</CompNfse>

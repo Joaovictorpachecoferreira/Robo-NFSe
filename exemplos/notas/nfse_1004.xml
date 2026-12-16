@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompNfse xmlns="http://www.abrasf.org.br/nfse.xsd">
+  <Nfse versao="2.04">
+    <InfNfse Id="nfse1004">
+      <Numero>1004</Numero>
+      <CodigoVerificacao>000003EC</CodigoVerificacao>
+      <DataEmissao>2026-11-07T16:00:00</DataEmissao>
+      <Servico>
+        <Valores>
+          <ValorServicos>2122.44</ValorServicos>
+          <ValorDeducoes>0.00</ValorDeducoes>
+          <ValorPis>13.80</ValorPis>
+          <ValorCofins>63.67</ValorCofins>
+          <ValorInss>0.00</ValorInss>
+          <ValorIr>0.00</ValorIr>
+          <ValorCsll>0.00</ValorCsll>
+          <IssRetido>2</IssRetido>
+          <ValorIss>106.12</ValorIss>
+          <Aliquota>5.00</Aliquota>
+        </Valores>
+        <ItemListaServico>17.06</ItemListaServico>
+        <Discriminacao>Campanha de marketing digital</Discriminacao>
+        <CodigoMunicipio>3550308</CodigoMunicipio>
+      </Servico>
+      <PrestadorServico>
+        <IdentificacaoPrestador>
+          <CpfCnpj><Cnpj>13356886000152</Cnpj></CpfCnpj>
+          <InscricaoMunicipal>13356886</InscricaoMunicipal>
+        </IdentificacaoPrestador>
+        <RazaoSocial>Grave Estúdio Criativo ME</RazaoSocial>
+      </PrestadorServico>
+      <TomadorServico>
+        <IdentificacaoTomador>
+          <CpfCnpj><Cnpj>21668732000124</Cnpj></CpfCnpj>
+        </IdentificacaoTomador>
+        <RazaoSocial>Indústria Metalúrgica Modelo S.A.</RazaoSocial>
+      </TomadorServico>
+    </InfNfse>
+  </Nfse>
+</CompNfse>

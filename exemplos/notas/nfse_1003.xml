@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompNfse xmlns="http://www.abrasf.org.br/nfse.xsd">
+  <Nfse versao="2.04">
+    <InfNfse Id="nfse1003">
+      <Numero>1003</Numero>
+      <CodigoVerificacao>000003EB</CodigoVerificacao>
+      <DataEmissao>2026-11-06T15:00:00</DataEmissao>
+      <Servico>
+        <Valores>
+          <ValorServicos>4587.00</ValorServicos>
+          <ValorDeducoes>0.00</ValorDeducoes>
+          <ValorPis>29.82</ValorPis>
+          <ValorCofins>137.61</ValorCofins>
+          <ValorInss>0.00</ValorInss>
+          <ValorIr>0.00</ValorIr>
+          <ValorCsll>0.00</ValorCsll>
+          <IssRetido>1</IssRetido>
+          <ValorIss>91.74</ValorIss>
+          <Aliquota>2.00</Aliquota>
+        </Valores>
+        <ItemListaServico>17.06</ItemListaServico>
+        <Discriminacao>Campanha de marketing digital</Discriminacao>
+        <CodigoMunicipio>3550308</CodigoMunicipio>
+      </Servico>
+      <PrestadorServico>
+        <IdentificacaoPrestador>
+          <CpfCnpj><Cnpj>12345678000100</Cnpj></CpfCnpj>
+          <InscricaoMunicipal>12345678</InscricaoMunicipal>
+        </IdentificacaoPrestador>
+        <RazaoSocial>Riff Digital Marketing Ltda</RazaoSocial>
+      </PrestadorServico>
+      <TomadorServico>
+        <IdentificacaoTomador>
+          <CpfCnpj><Cnpj>28728463000193</Cnpj></CpfCnpj>
+        </IdentificacaoTomador>
+        <RazaoSocial>Padaria Pão Dourado Ltda</RazaoSocial>
+      </TomadorServico>
+    </InfNfse>
+  </Nfse>
+</CompNfse>

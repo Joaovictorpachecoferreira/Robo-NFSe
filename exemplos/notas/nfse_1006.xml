@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompNfse xmlns="http://www.abrasf.org.br/nfse.xsd">
+  <Nfse versao="2.04">
+    <InfNfse Id="nfse1006">
+      <Numero>1006</Numero>
+      <CodigoVerificacao>000003EE</CodigoVerificacao>
+      <DataEmissao>2026-11-09T12:00:00</DataEmissao>
+      <Servico>
+        <Valores>
+          <ValorServicos>12437.81</ValorServicos>
+          <ValorDeducoes>0.00</ValorDeducoes>
+          <ValorPis>80.85</ValorPis>
+          <ValorCofins>373.13</ValorCofins>
+          <ValorInss>0.00</ValorInss>
+          <ValorIr>0.00</ValorIr>
+          <ValorCsll>0.00</ValorCsll>
+          <IssRetido>2</IssRetido>
+          <ValorIss>258.76</ValorIss>
+          <Aliquota>2.00</Aliquota>
+        </Valores>
+        <ItemListaServico>1.03</ItemListaServico>
+        <Discriminacao>Processamento e armazenamento de dados</Discriminacao>
+        <CodigoMunicipio>3550308</CodigoMunicipio>
+      </Servico>
+      <PrestadorServico>
+        <IdentificacaoPrestador>
+          <CpfCnpj><Cnpj>95822412000113</Cnpj></CpfCnpj>
+          <InscricaoMunicipal>95822412</InscricaoMunicipal>
+        </IdentificacaoPrestador>
+        <RazaoSocial>Byte Forte Consultoria em TI Ltda</RazaoSocial>
+      </PrestadorServico>
+      <TomadorServico>
+        <IdentificacaoTomador>
+          <CpfCnpj><Cnpj>39958838000128</Cnpj></CpfCnpj>
+        </IdentificacaoTomador>
+        <RazaoSocial>Comercial Horizonte Exemplo S.A.</RazaoSocial>
+      </TomadorServico>
+    </InfNfse>
+  </Nfse>
+</CompNfse>

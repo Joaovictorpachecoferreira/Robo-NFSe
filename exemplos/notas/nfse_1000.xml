@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompNfse xmlns="http://www.abrasf.org.br/nfse.xsd">
+  <Nfse versao="2.04">
+    <InfNfse Id="nfse1000">
+      <Numero>1000</Numero>
+      <CodigoVerificacao>000003E8</CodigoVerificacao>
+      <DataEmissao>2026-11-03T12:00:00</DataEmissao>
+      <Servico>
+        <Valores>
+          <ValorServicos>1549.78</ValorServicos>
+          <ValorDeducoes>0.00</ValorDeducoes>
+          <ValorPis>10.07</ValorPis>
+          <ValorCofins>46.49</ValorCofins>
+          <ValorInss>0.00</ValorInss>
+          <ValorIr>0.00</ValorIr>
+          <ValorCsll>0.00</ValorCsll>
+          <IssRetido>1</IssRetido>
+          <ValorIss>31.00</ValorIss>
+          <Aliquota>2.00</Aliquota>
+        </Valores>
+        <ItemListaServico>1.07</ItemListaServico>
+        <Discriminacao>Suporte técnico em informática</Discriminacao>
+        <CodigoMunicipio>3550308</CodigoMunicipio>
+      </Servico>
+      <PrestadorServico>
+        <IdentificacaoPrestador>
+          <CpfCnpj><Cnpj>42868828000106</Cnpj></CpfCnpj>
+          <InscricaoMunicipal>42868828</InscricaoMunicipal>
+        </IdentificacaoPrestador>
+        <RazaoSocial>Palheta Assessoria Contábil Ltda</RazaoSocial>
+      </PrestadorServico>
+      <TomadorServico>
+        <IdentificacaoTomador>
+          <CpfCnpj><Cnpj>83197857000170</Cnpj></CpfCnpj>
+        </IdentificacaoTomador>
+        <RazaoSocial>Clínica Bem Viver Exemplo Ltda</RazaoSocial>
+      </TomadorServico>
+    </InfNfse>
+  </Nfse>
+</CompNfse>

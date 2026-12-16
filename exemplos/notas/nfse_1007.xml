@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompNfse xmlns="http://www.abrasf.org.br/nfse.xsd">
+  <Nfse versao="2.04">
+    <InfNfse Id="nfse1007">
+      <Numero>1007</Numero>
+      <CodigoVerificacao>000003EF</CodigoVerificacao>
+      <DataEmissao>2026-11-10T14:00:00</DataEmissao>
+      <Servico>
+        <Valores>
+          <ValorServicos>15602.17</ValorServicos>
+          <ValorDeducoes>0.00</ValorDeducoes>
+          <ValorPis>101.41</ValorPis>
+          <ValorCofins>468.07</ValorCofins>
+          <ValorInss>0.00</ValorInss>
+          <ValorIr>0.00</ValorIr>
+          <ValorCsll>0.00</ValorCsll>
+          <IssRetido>2</IssRetido>
+          <ValorIss>312.04</ValorIss>
+          <Aliquota>2.00</Aliquota>
+        </Valores>
+        <ItemListaServico>17.19</ItemListaServico>
+        <Discriminacao>Serviços de contabilidade</Discriminacao>
+        <CodigoMunicipio>3550308</CodigoMunicipio>
+      </Servico>
+      <PrestadorServico>
+        <IdentificacaoPrestador>
+          <CpfCnpj><Cnpj>46913810000130</Cnpj></CpfCnpj>
+          <InscricaoMunicipal>46913810</InscricaoMunicipal>
+        </IdentificacaoPrestador>
+        <RazaoSocial>Distorção Engenharia de Dados Ltda</RazaoSocial>
+      </PrestadorServico>
+      <TomadorServico>
+        <IdentificacaoTomador>
+          <CpfCnpj><Cnpj>23756669000103</Cnpj></CpfCnpj>
+        </IdentificacaoTomador>
+        <RazaoSocial>Transportes Rota Fictícia Ltda</RazaoSocial>
+      </TomadorServico>
+    </InfNfse>
+  </Nfse>
+</CompNfse>

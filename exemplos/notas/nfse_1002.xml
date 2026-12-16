@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompNfse xmlns="http://www.abrasf.org.br/nfse.xsd">
+  <Nfse versao="2.04">
+    <InfNfse Id="nfse1002">
+      <Numero>1002</Numero>
+      <CodigoVerificacao>000003EA</CodigoVerificacao>
+      <DataEmissao>2026-11-05T15:00:00</DataEmissao>
+      <Servico>
+        <Valores>
+          <ValorServicos>6996.59</ValorServicos>
+          <ValorDeducoes>0.00</ValorDeducoes>
+          <ValorPis>45.48</ValorPis>
+          <ValorCofins>209.90</ValorCofins>
+          <ValorInss>0.00</ValorInss>
+          <ValorIr>0.00</ValorIr>
+          <ValorCsll>0.00</ValorCsll>
+          <IssRetido>2</IssRetido>
+          <ValorIss>349.83</ValorIss>
+          <Aliquota>5.00</Aliquota>
+        </Valores>
+        <ItemListaServico>1.07</ItemListaServico>
+        <Discriminacao>Suporte técnico em informática</Discriminacao>
+        <CodigoMunicipio>3550308</CodigoMunicipio>
+      </Servico>
+      <PrestadorServico>
+        <IdentificacaoPrestador>
+          <CpfCnpj><Cnpj>42868828000106</Cnpj></CpfCnpj>
+          <InscricaoMunicipal>42868828</InscricaoMunicipal>
+        </IdentificacaoPrestador>
+        <RazaoSocial>Palheta Assessoria Contábil Ltda</RazaoSocial>
+      </PrestadorServico>
+      <TomadorServico>
+        <IdentificacaoTomador>
+          <CpfCnpj><Cnpj>23756669000103</Cnpj></CpfCnpj>
+        </IdentificacaoTomador>
+        <RazaoSocial>Transportes Rota Fictícia Ltda</RazaoSocial>
+      </TomadorServico>
+    </InfNfse>
+  </Nfse>
+</CompNfse>
