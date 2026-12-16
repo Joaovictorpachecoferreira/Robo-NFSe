@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Robô NFS-e · demonstração</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>🤖 Robô <span class="destaque">NFS-e</span></h1>
+    <a class="suave" href="https://github.com/Joaovictorpachecoferreira/Robo-NFSe">Código no GitHub</a>
+  </header>
+
+  <main>
+    <p class="intro">
+      O robô lê notas fiscais de serviço em XML, confere CNPJ, datas e cálculo do ISS e lança no sistema contábil
+      só as notas válidas, sem lançar a mesma nota duas vezes. Aqui ele roda inteiro no seu navegador, com o mesmo
+      código Python do repositório e notas fictícias.
+    </p>
+
+    <p id="carregando" class="aviso" role="status">Carregando o Python no navegador (leva alguns segundos na primeira vez)…</p>
+
+    <section class="cartao" id="painel" hidden>
+      <h2>1. Notas na pasta de entrada <span id="contagem" class="suave"></span></h2>
+      <div class="linha">
+        <button type="button" id="btn-exemplos" class="secundario">Usar as 10 notas de exemplo</button>
+        <button type="button" id="btn-gerar" class="secundario">Gerar outro lote</button>
+        <label class="secundario botao-arquivo">Enviar meus XML<input type="file" id="arquivos" accept=".xml,text/xml" multiple hidden></label>
+        <button type="button" id="btn-limpar" class="secundario">Esvaziar</button>
+      </div>
+      <ul id="lista-arquivos" class="arquivos"></ul>
+
+      <h2>2. Rodar o robô</h2>
+      <div class="linha">
+        <button type="button" id="btn-simular" class="secundario">Só validar (simulação)</button>
+        <button type="button" id="btn-lancar">Validar e lançar no sistema contábil de teste</button>
+        <button type="button" id="btn-recomecar" class="secundario">Recomeçar</button>
+      </div>
+      <p class="suave">Rode o lançamento duas vezes: na segunda o robô reconhece as notas já lançadas e não repete nada.</p>
+    </section>
+
+    <section class="cartao" id="saida" hidden>
+      <h2>3. Resultado</h2>
+      <div id="cartoes-resumo" class="resumo"></div>
+      <div class="tabela">
+        <table>
+          <thead>
+            <tr><th>Arquivo</th><th>Situação</th><th>Nº</th><th>Prestador</th><th>Tomador</th><th class="num">Serviços (R$)</th><th class="num">ISS (R$)</th><th>Detalhe</th></tr>
+          </thead>
+          <tbody id="linhas"></tbody>
+        </table>
+      </div>
+      <div class="linha">
+        <button type="button" id="btn-csv" class="secundario">Baixar o relatório CSV</button>
+      </div>
+      <details>
+        <summary>Resumo como sai no terminal</summary>
+        <pre id="resumo-texto"></pre>
+      </details>
+    </section>
+
+    <dialog id="dialogo-xml">
+      <h3 id="titulo-xml"></h3>
+      <pre id="conteudo-xml"></pre>
+      <form method="dialog"><button>Fechar</button></form>
+    </dialog>
+  </main>
+
+  <footer class="suave">Dados fictícios. Nada sai do seu navegador.</footer>
+  <script src="demo.js"></script>
+</body>
+</html>

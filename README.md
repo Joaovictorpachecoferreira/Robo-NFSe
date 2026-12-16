@@ -4,6 +4,8 @@ Automação em Python que lê notas fiscais de serviço eletrônicas (NFS-e) em 
 
 > Versão de portfólio inspirada num problema real que resolvi num escritório de contabilidade. O código foi escrito do zero e todos os dados (empresas, CNPJs, valores) são fictícios.
 
+**[▶️ Abrir a demonstração online](https://joaovictorpachecoferreira.github.io/Robo-NFSe/)**: o mesmo código Python rodando no navegador, com as notas de exemplo. Dá para validar, lançar, enviar seus próprios XML e baixar o relatório.
+
 [English summary below](#english-summary)
 
 ## O problema
@@ -77,13 +79,23 @@ robo-nfse --help
 
 Para apontar para uma API de verdade, use `--api-url` (ou a variável `ROBO_NFSE_API_URL`) e passe o token em `ROBO_NFSE_TOKEN`.
 
+### Demonstração online (GitHub Pages)
+
+O GitHub Pages só hospeda arquivos estáticos, então a página usa o [Pyodide](https://pyodide.org) para rodar o Python no próprio navegador. Ela carrega o mesmo pacote `robo_nfse` e as notas de `exemplos/notas`; só o envio muda, indo para um sistema contábil de teste em memória que recusa nota repetida, como a API falsa. Nenhum XML sai do navegador.
+
+```bash
+python scripts/build_pages.py   # monta o site em _site/
+```
+
+O workflow `.github/workflows/pages.yml` monta e publica o site a cada push na `main`.
+
 ## Testes
 
 ```bash
 pytest
 ```
 
-São 30 testes cobrindo leitura do XML, regras de validação, novas tentativas, idempotência, API fora do ar e relatório. Os testes de integração sobem a API falsa numa porta livre, sem depender de nada externo.
+São 35 testes cobrindo leitura do XML, regras de validação, novas tentativas, idempotência, API fora do ar e relatório. Os testes de integração sobem a API falsa numa porta livre, sem depender de nada externo. A demonstração online também é testada: o site é montado e a página roda o pacote extraído do zip, como no navegador.
 
 ## Estrutura
 
@@ -99,6 +111,8 @@ src/robo_nfse/
 ├── mock_api.py     # API falsa do sistema contábil
 ├── gerador.py      # gera XMLs fictícios
 └── cli.py          # linha de comando
+pages/              # demonstração online (página + ponte com o Pyodide)
+scripts/            # monta o site do GitHub Pages
 ```
 
 ## Decisões que tomei
@@ -120,7 +134,7 @@ src/robo_nfse/
 
 **NFS-e Robot** is a Python automation that reads Brazilian service invoices (NFS-e, ABRASF XML layout), validates them (tax ID check digits, municipal service tax math, withholdings) and posts them to an accounting system API. It retries on 5xx errors with exponential backoff, never posts the same invoice twice (local SQLite log plus HTTP 409 handling) and writes a CSV report with the outcome of every file.
 
-It is a portfolio rewrite of an automation I built at an accounting firm: new code from scratch, fictitious data only, no external dependencies, and 30 tests. Run `pip install -e ".[dev]"`, start the mock API with `robo-nfse mock-api`, then `robo-nfse processar --entrada exemplos/notas`.
+It is a portfolio rewrite of an automation I built at an accounting firm: new code from scratch, fictitious data only, no external dependencies, and 35 tests. Run `pip install -e ".[dev]"`, start the mock API with `robo-nfse mock-api`, then `robo-nfse processar --entrada exemplos/notas`. There is also a [live demo](https://joaovictorpachecoferreira.github.io/Robo-NFSe/) that runs the same package in the browser with Pyodide.
 
 ---
 

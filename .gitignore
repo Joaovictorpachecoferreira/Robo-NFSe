@@ -8,3 +8,4 @@ build/
 dist/
 saida/
 .env
+_site/
